@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Ley Lines, Tested: Are Ancient Sites in Britain Lined Up More Than Chance Allows?"
+type: dataset
+authors:
+  - family-names: Hotham
+    given-names: Tristan
+    orcid: "https://orcid.org/0000-0003-4931-9349"
+    affiliation: "Independent researcher"
+doi: "10.5281/zenodo.23691885"
+url: "https://maps.tristanhotham.com/ley-lines/"
+repository-code: "https://github.com/Tristan-Hotham/ley-lines"
+license: CC-BY-SA-4.0
+keywords:
+  - "ley lines"
+  - "alignments"
+  - "Alfred Watkins"
+  - "Saint Michael's line"
+  - "spatial statistics"
+  - "Monte Carlo simulation"
+  - "archaeology"
+  - "Great Britain"
+  - "OpenStreetMap"
+  - "Wikidata"
